@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NASJ · نَسْج Skills Ecosystem</title>
+<meta name="description" content="NASJ connects students, professors, professionals, clubs and companies around skills proven with evidence.">
+<meta name="theme-color" content="#0B0F1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23202B3C'/%3E%3Cg fill='none' stroke-linecap='round' stroke-width='6.5'%3E%3Cpath d='M14 36V12' stroke='%232DD4BF'/%3E%3Cpath d='M14 12 34 36' stroke='%23202B3C' stroke-width='11'/%3E%3Cpath d='M14 12 34 36' stroke='%23A855F7'/%3E%3Cpath d='M34 36V24' stroke='%23202B3C' stroke-width='11'/%3E%3Cpath d='M34 36V12' stroke='%232DD4BF'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Noto+Kufi+Arabic:wght@300..800&family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-full">
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ================= LANDING: English first screen, Arabic after ================= -->
+<div id="landing" dir="ltr" lang="en">
+  <header class="land-nav">
+    <div class="mx-auto max-w-[1280px] px-4 md:px-8 h-16 md:h-20 flex items-center justify-between">
+      <a href="#home" class="brand" aria-label="NASJ home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="lm-a" d="M12 38V10"/><path class="lm-gap" d="M12 10 36 38"/><path class="lm-b" d="M12 10 36 38"/><path class="lm-gap" d="M36 38V24"/><path class="lm-a" d="M36 38V10"/></svg>
+        <span class="logo-ar text-[24px]" lang="ar">نَسْج</span><span class="brand-sep"></span><span class="brand-en">NASJ</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1 text-sm text-ink2">
+        <a class="btn btn-ghost btn-sm" href="#journey" data-scroll="journey">Journey</a>
+        <a class="btn btn-ghost btn-sm" href="#roles" data-scroll="roles">Roles</a>
+        <a class="btn btn-ghost btn-sm" href="#passport" data-scroll="passport">Skill Passport</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#join">Join NASJ <i data-lucide="arrow-up-right"></i></a>
+    </div>
+  </header>
+
+  <section class="hero" id="hero" aria-label="Introduction">
+    <canvas id="weave" aria-hidden="true"></canvas>
+    <div class="hero-vignette"></div>
+
+    <div class="beat beat-1 top-[20%] md:top-[21%]">
+      <div class="mx-auto max-w-[1280px] px-4 md:px-8">
+        <p class="eyebrow mb-6"><span class="kicker-gold">نَسْج</span> &nbsp;·&nbsp; skills, woven from evidence</p>
+        <h1 class="split display text-[clamp(56px,10.5vw,156px)] leading-[.9] max-w-[9ch]" data-accent="prove.">Skills you can prove.</h1>
+        <p class="mt-7 max-w-[46ch] text-ink2 text-[clamp(15px,1.5vw,18px)] leading-relaxed">One platform where students, professors, professionals, clubs and companies meet around a single rule: a skill counts when the work shows it.</p>
+        <div class="mt-8 flex flex-wrap gap-3 pe">
+          <a class="btn btn-primary btn-lg" href="#join">Join NASJ, it's free <i data-lucide="arrow-right"></i></a>
+          <a class="btn btn-lg" href="#student-overview"><i data-lucide="play"></i> Explore the demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="beat beat-2 bottom-[14%]">
+      <div class="mx-auto max-w-[1280px] px-4 md:px-8 flex justify-end">
+        <div class="max-w-[16ch] text-right">
+          <p class="eyebrow mb-3">01 &nbsp;Threads</p>
+          <h2 class="display text-[clamp(38px,5.6vw,84px)] leading-[.95]">Every activity is a <em class="text-gold">thread.</em></h2>
+          <p class="mt-4 text-ink2">Courses, challenges, hackathons, club work, mentorship.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="beat beat-3 top-[18%]">
+      <div class="mx-auto max-w-[1280px] px-4 md:px-8">
+        <p class="eyebrow mb-3">02 &nbsp;Weave</p>
+        <h2 class="display text-[clamp(38px,5.6vw,84px)] leading-[.95] max-w-[13ch]">Assessed, evaluated, <em class="text-gold">woven together.</em></h2>
+      </div>
+    </div>
+
+    <div class="beat beat-4 top-1/2 -translate-y-1/2 text-center">
+      <div class="mx-auto max-w-[1280px] px-4 md:px-8">
+        <p class="eyebrow mb-4">03 &nbsp;Proof</p>
+        <h2 class="display text-[clamp(44px,7.6vw,116px)] leading-[.92]">One passport<br>employers <em class="text-gold">trust.</em></h2>
+      </div>
+    </div>
+
+    <div class="scroll-hint absolute bottom-6 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 text-muted">
+      <span class="mono text-[10px] tracking-[.25em]">SCROLL</span>
+      <span class="block w-px h-10 bg-gradient-to-b from-[var(--gold)] to-transparent"></span>
+    </div>
+  </section>
+
+  <!-- ===== Arabic from here ===== -->
+  <div class="ar-zone" dir="rtl" lang="ar">
+
+  <section class="relative mx-auto max-w-[1280px] px-4 md:px-8 py-24 md:py-36">
+    <div class="grid md:grid-cols-12 gap-10">
+      <div class="md:col-span-5">
+        <p class="eyebrow mb-4">الفجوة</p>
+        <h2 class="display text-[clamp(32px,4vw,58px)] leading-[1.35]">المواهب في كل مكان، <span class="grad-text">وإثباتها</span> نادر.</h2>
+        <p class="mt-5 text-ink2 leading-[1.9] max-w-[38ch]">نَسْج تربط التعليم الأكاديمي بالخبرة العملية، وتجمع الطلاب والدكاترة والخريجين والشركات والأندية في مجتمع واحد يتعلّم ويطبّق ويبني الفرص معًا.</p>
+      </div>
+      <div class="md:col-span-7 grid sm:grid-cols-2 gap-3" data-stagger>
+        <div class="card card-pad"><span class="ico-chip" style="--c:var(--s-assessed)"><i data-lucide="graduation-cap"></i></span><p class="mt-4 font-semibold">الطلاب</p><p class="mt-1 text-sm text-ink2 leading-relaxed">يجمعون الشهادات وساعات الأندية دون أن تُظهر ما أنجزوه فعلًا.</p></div>
+        <div class="card card-pad"><span class="ico-chip" style="--c:var(--gold)"><i data-lucide="building-2"></i></span><p class="mt-4 font-semibold">الشركات</p><p class="mt-1 text-sm text-ink2 leading-relaxed">تفرز سيرًا ذاتية متشابهة، بلا طريقة لرؤية العمل الحقيقي.</p></div>
+        <div class="card card-pad"><span class="ico-chip" style="--c:var(--s-evaluated)"><i data-lucide="book-open"></i></span><p class="mt-4 font-semibold">الأساتذة</p><p class="mt-1 text-sm text-ink2 leading-relaxed">يقدّمون نظرية متينة، وروابطها بمشكلات السوق الحالية قليلة.</p></div>
+        <div class="card card-pad"><span class="ico-chip" style="--c:var(--amber)"><i data-lucide="briefcase"></i></span><p class="mt-4 font-semibold">الخريجون والمهنيون</p><p class="mt-1 text-sm text-ink2 leading-relaxed">يملكون معرفة السوق التي يحتاجها الطلاب، بلا قناة لنقلها.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="net" id="net" aria-label="المهارة تلتقي بالدليل">
+    <canvas id="netCanvas" aria-hidden="true"></canvas>
+    <div class="net-layer" id="netLayer" aria-hidden="true"></div>
+    <div class="net-fade"></div>
+    <div class="net-copy">
+      <div class="mx-auto max-w-[1280px] px-4 md:px-8">
+        <div class="max-w-[30rem]">
+          <p class="eyebrow mb-4">المهارة تلتقي بالدليل</p>
+          <h2 class="display text-[clamp(32px,4vw,56px)] leading-[1.35]">كل مهارة تبحث عن <span class="grad-text">دليلها.</span></h2>
+          <p class="mt-5 text-ink2 leading-[1.9]">في نَسْج ترتبط المهارة بعمل حقيقي: تحدي شركة، هاكاثون، تقييم أستاذ، مشروع نادي. كل ارتباط مكتمل يُختم «موثّقة».</p>
+          <div class="mt-6 net-legend">
+            <span><i class="inline-block w-2.5 h-2.5 rounded-full" style="background:var(--gold);box-shadow:0 0 10px var(--gold)"></i>مهارة</span>
+            <span><i class="inline-block w-3 h-3 rounded-[4px] border-[1.5px]" style="border-color:var(--s-assessed)"></i>دليل</span>
+            <span><i data-lucide="badge-check" class="w-3.5 h-3.5 text-gold"></i>ارتباط موثّق</span>
+            <span class="hidden md:inline-flex text-ink2">اضغطي داخل الحقل لتربطي مهارة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="relative mx-auto max-w-[1280px] px-4 md:px-8 py-16 md:py-28">
+    <p class="eyebrow mb-4">الرحلة</p>
+    <h2 class="display text-[clamp(32px,4vw,56px)] leading-[1.35] max-w-[20ch]">ست خطوات من الاهتمام إلى أن <span class="grad-text">تُكتشَف.</span></h2>
+    <div class="relative mt-14">
+      <svg class="absolute left-0 right-0 top-[23px] w-full h-[2px] hidden md:block" viewBox="0 0 1000 2" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="jl" x1="1" x2="0" y1="0" y2="0"><stop offset="0" stop-color="#5FBFAE"/><stop offset="1" stop-color="#AA92D6"/></linearGradient></defs><line class="journey-line" x1="1000" y1="1" x2="0" y2="1" stroke="url(#jl)" stroke-width="2" pathLength="1" stroke-dasharray="1" stroke-dashoffset="0"></line></svg>
+      <ol class="grid grid-cols-2 md:grid-cols-6 gap-x-4 gap-y-10 relative" data-stagger>
+        <li><span class="node done"><i data-lucide="compass"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">اكتشف</p><p class="mt-1 text-sm text-ink2">اعرف المهارات التي يطلبها السوق الآن.</p></li>
+        <li><span class="node done"><i data-lucide="book-marked"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">تعلّم</p><p class="mt-1 text-sm text-ink2">اتبع مسارًا مبنيًا على مستواك المقاس.</p></li>
+        <li><span class="node done"><i data-lucide="hammer"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">تدرّب</p><p class="mt-1 text-sm text-ink2">حلّ تحديات شركات حقيقية ومهام هاكاثون.</p></li>
+        <li><span class="node done"><i data-lucide="clipboard-check"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">قيِّم عملك</p><p class="mt-1 text-sm text-ink2">أساتذة ومهنيون يقيّمون العمل وفق معايير.</p></li>
+        <li><span class="node done"><i data-lucide="badge-check"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">وثِّق</p><p class="mt-1 text-sm text-ink2">أدلة من مصادر مستقلة تختم المهارة.</p></li>
+        <li><span class="node now"><i data-lucide="radar"></i></span><p class="mt-4 text-[13px] text-gold font-semibold">اُكتشَف</p><p class="mt-1 text-sm text-ink2">الشركات تبحث في الجوازات الموثّقة، لا في السير الذاتية.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="roles" class="relative mx-auto max-w-[1280px] px-4 md:px-8 py-16 md:py-28">
+    <div class="flex flex-wrap items-end justify-between gap-6">
+      <div>
+        <p class="eyebrow mb-4">مجتمع متكامل يربط المعرفة بالفرص</p>
+        <h2 class="display text-[clamp(32px,4vw,56px)] leading-[1.35] max-w-[16ch]">خمسة أدوار على <span class="grad-text">نَوْلٍ واحد.</span></h2>
+      </div>
+      <p class="text-ink2 max-w-[40ch] leading-[1.9]">لكل دور لوحته وقائمته وأدواته، والتجربة تنقلك بينها دون تسجيل دخول.</p>
+    </div>
+    <div class="mt-12 grid md:grid-cols-6 gap-3" id="roleBento" data-stagger></div>
+  </section>
+
+  <section id="passport" class="relative mx-auto max-w-[1280px] px-4 md:px-8 py-16 md:py-28">
+    <div class="grid lg:grid-cols-12 gap-10 items-start">
+      <div class="lg:col-span-5">
+        <p class="eyebrow mb-4">جواز المهارات</p>
+        <h2 class="display text-[clamp(32px,4vw,56px)] leading-[1.35]">الادّعاء شيء، <span class="grad-text">والإثبات</span> شيء آخر.</h2>
+        <p class="mt-5 text-ink2 leading-[1.9] max-w-[44ch]">كل مهارة تصعد أربع مراحل، وكل مرحلة تحتاج شيئًا حقيقيًا: اختبارًا عمليًا، ومقيّمًا مؤهلًا، وأدلة من أكثر من مصدر. شهادات الحضور تبقى في السجل، ولا تُحسب إثباتًا وحدها.</p>
+        <a href="#student-passport" class="btn btn-primary btn-lg mt-8">افتح جواز ريم <i data-lucide="arrow-left"></i></a>
+      </div>
+      <div class="lg:col-span-7 grid gap-3" id="ladder" data-stagger></div>
+    </div>
+  </section>
+
+  <section class="relative mx-auto max-w-[1280px] px-4 md:px-8 pb-20">
+    <div class="cta-band">
+      <div class="flex items-center gap-5">
+        <span class="logo-tile w-16 h-16"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="lm-a" d="M12 38V10"/><path class="lm-gap" d="M12 10 36 38"/><path class="lm-b" d="M12 10 36 38"/><path class="lm-gap" d="M36 38V24"/><path class="lm-a" d="M36 38V10"/></svg></span>
+        <div><p class="display text-[clamp(24px,2.6vw,36px)] leading-[1.4]">المعرفة والمهارة… إلى فرصة حقيقية.</p><p class="text-ink2 mt-1">مجتمع يربط التعليم بسوق العمل.</p></div>
+      </div>
+      <div class="flex flex-wrap gap-3"><a class="btn btn-primary btn-lg" href="#join">انضم إلى نَسْج مجانًا <i data-lucide="arrow-left"></i></a><a class="btn btn-lg" href="#student-overview"><i data-lucide="play"></i>اكتشف المنصة</a></div>
+    </div>
+  </section>
+
+  <footer class="mx-auto max-w-[1280px] px-4 md:px-8 py-12 border-t hair flex flex-wrap gap-4 items-center justify-between text-sm text-muted">
+    <div class="flex items-center gap-3"><svg class="logo-mark w-7 h-7" viewBox="0 0 48 48" aria-hidden="true"><path class="lm-a" d="M12 38V10"/><path class="lm-gap" d="M12 10 36 38"/><path class="lm-b" d="M12 10 36 38"/><path class="lm-gap" d="M36 38V24"/><path class="lm-a" d="M36 38V10"/></svg><span class="logo-ar text-xl text-ink">نَسْج</span><span>منظومة تطوير المهارات والمسار المهني</span></div>
+    <span class="demo-flag">نسخة تجريبية · جميع الأشخاص والجهات خيالية</span>
+  </footer>
+  </div>
+</div>
+
+<!-- ================= JOIN: account type ================= -->
+<div id="join" dir="rtl" lang="ar" hidden>
+  <header class="mx-auto max-w-[1280px] px-4 md:px-8 h-16 md:h-20 flex items-center justify-between">
+    <a href="#home" class="brand" aria-label="العودة للرئيسية"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="lm-a" d="M12 38V10"/><path class="lm-gap" d="M12 10 36 38"/><path class="lm-b" d="M12 10 36 38"/><path class="lm-gap" d="M36 38V24"/><path class="lm-a" d="M36 38V10"/></svg><span class="logo-ar text-[24px]">نَسْج</span><span class="brand-sep"></span><span class="brand-en">NASJ</span></a>
+    <a href="#home" class="btn btn-ghost btn-sm"><i data-lucide="arrow-right"></i>العودة</a>
+  </header>
+  <main class="mx-auto max-w-[1280px] px-4 md:px-8 pb-16 grid lg:grid-cols-12 gap-6 items-stretch" id="joinMain"></main>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="app" class="app" dir="rtl" lang="ar" hidden>
+  <aside class="side" id="side" aria-label="التنقل الرئيسي">
+    <div class="h-16 px-5 flex items-center justify-between border-b hair">
+      <a href="#home" class="brand" aria-label="العودة للمقدمة"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path class="lm-a" d="M12 38V10"/><path class="lm-gap" d="M12 10 36 38"/><path class="lm-b" d="M12 10 36 38"/><path class="lm-gap" d="M36 38V24"/><path class="lm-a" d="M36 38V10"/></svg><span class="logo-ar text-[22px]">نَسْج</span><span class="brand-sep"></span><span class="brand-en">NASJ</span></a>
+      <button class="btn btn-ghost btn-icon btn-sm lg:hidden" data-act="closeSide" aria-label="إغلاق القائمة"><i data-lucide="x"></i></button>
+    </div>
+    <div class="px-3 pt-4" id="sideRole"></div>
+    <nav class="flex-1 overflow-y-auto px-3 py-3 no-scrollbar" id="sideNav"></nav>
+    <div class="p-3 border-t hair" id="sideFoot"></div>
+  </aside>
+  <div class="scrim" id="scrim" data-act="closeSide"></div>
+
+  <div class="min-w-0 flex flex-col">
+    <header class="topbar">
+      <div class="h-16 px-4 md:px-8 flex items-center gap-3">
+        <button class="btn btn-ghost btn-icon lg:hidden" data-act="openSide" aria-label="فتح القائمة"><i data-lucide="menu"></i></button>
+        <div class="min-w-0 flex-1">
+          <p class="eyebrow truncate leading-tight" id="crumbRole">طالب</p>
+          <p class="text-[15px] font-semibold truncate leading-tight mt-0.5" id="crumbPage">نظرة عامة</p>
+        </div>
+        <button class="search-btn hidden md:inline-flex" data-act="palette" aria-label="بحث سريع في الصفحات" aria-keyshortcuts="Control+K"><i data-lucide="search"></i><span>بحث سريع</span><kbd dir="ltr">Ctrl K</kbd></button>
+        <button class="btn btn-ghost btn-icon md:hidden" data-act="palette" aria-label="بحث سريع"><i data-lucide="search"></i></button>
+        <span class="demo-pill hidden xl:inline-flex" data-tip="بيانات توضيحية، والتنقّل بين الأدوار بلا تسجيل دخول"><i class="pulse-dot"></i>وضع تجريبي</span>
+        <button class="btn btn-ghost btn-icon hidden sm:inline-flex" data-act="toggleSound" id="soundBtn" aria-label="تشغيل أو إيقاف أصوات الواجهة" data-tip="أصوات الواجهة"><i data-lucide="volume-2"></i></button>
+        <button class="btn btn-ghost btn-icon relative" data-act="notifs" aria-label="الإشعارات" data-tip="الإشعارات"><i data-lucide="bell"></i><span class="absolute top-2 left-2.5 w-1.5 h-1.5 rounded-full bg-[var(--gold)]"></span></button>
+        <div class="relative" id="roleWrap">
+          <button class="btn h-11 ps-1.5 pe-3 gap-2.5 rounded-full" data-act="toggleMega" aria-haspopup="true" aria-expanded="false" id="roleBtn"></button>
+          <div class="mega" id="mega" role="menu"></div>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="flex-1 px-4 md:px-8 py-6 md:py-8 pb-28 lg:pb-8 mx-auto w-full max-w-[1400px]" tabindex="-1"></main>
+  </div>
+  <nav class="botnav lg:hidden" id="botNav" aria-label="التنقل السريع"></nav>
+</div>
+
+<div class="overlay" id="overlay" dir="rtl" lang="ar" aria-hidden="true"><div class="dialog" id="dialog" role="dialog" aria-modal="true"></div></div>
+<div class="toasts" id="toasts" dir="rtl" lang="ar" aria-live="polite"></div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/views-student.js"></script>
+<script src="js/views-roles.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
