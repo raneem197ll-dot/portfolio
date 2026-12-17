@@ -162,7 +162,9 @@
       open.style.cssText = "position:fixed;bottom:20px;inset-inline-start:20px;z-index:2147482999;font:600 14px 'Noto Kufi Arabic',system-ui,sans-serif;color:#7d0a1c;background:#fff;border:0;border-radius:999px;padding:12px 20px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .25s cubic-bezier(.22,.8,.18,1)";
       open.onmouseenter = function () { open.style.transform = "translateY(-2px)"; };
       open.onmouseleave = function () { open.style.transform = ""; };
-      document.body.appendChild(open);
+      open.style.display = "none"; document.body.appendChild(open);
+      var shown = false, showBtn = function () { if (shown) return; shown = true; open.style.display = ""; };
+      var tries = 0, iv = setInterval(function () { tries++; if (document.getElementById("root") && document.getElementById("root").children.length && !document.querySelector(".intro")) { clearInterval(iv); showBtn(); } else if (tries > 60) { clearInterval(iv); showBtn(); } }, 250);
       var prevOv = "";
       var close = function () { host.style.display = "none"; document.documentElement.style.overflow = prevOv; open.focus(); };
       open.onclick = function () { prevOv = document.documentElement.style.overflow; document.documentElement.style.overflow = "hidden"; host.style.display = "block"; root.querySelector(".x").focus(); };
